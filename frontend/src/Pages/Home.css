@@ -1,0 +1,50 @@
+.container {
+  max-width: 98%;
+  height: 90vh;
+}
+.map {
+  width: 100%;
+  height: 70%;
+}
+.map iframe {
+  width: 100%;
+  height: 100%;
+}
+.trip {
+  width: 100%;
+  height: 30%;
+  padding: 0px 5px;
+}
+.trip h1 {
+  font-size: 30px;
+  text-align: left;
+  padding: 10px;
+}
+.trip .input-div {
+  display: flex;
+  flex-direction: column;
+}
+.input-div input {
+  padding: 17px;
+  border: none;
+  outline: none;
+  background-color: rgb(243, 238, 238);
+  border-radius: 5px;
+  margin-left: 12px;
+  position: relative;
+}
+.input-div ::placeholder {
+  padding-left: 40px;
+  font-size: 17px;
+}
+.input-div::after {
+  content: "";
+  display: block;
+  background-color: rgb(51, 50, 50);
+  width: 5px;
+  height: 70px;
+  position: absolute;
+  left: 40px;
+  bottom: 110px;
+  border-radius: 5px;
+}
