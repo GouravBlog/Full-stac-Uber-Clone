@@ -1,6 +1,7 @@
 .container {
   max-width: 98%;
   height: 90vh;
+  position: relative;
 }
 .map {
   width: 100%;
@@ -14,6 +15,9 @@
   width: 100%;
   height: 30%;
   padding: 0px 5px;
+  position: absolute;
+  /* bottom: 65vh; */
+  background-color: #fff;
 }
 .trip h1 {
   font-size: 30px;
@@ -45,6 +49,14 @@
   height: 70px;
   position: absolute;
   left: 40px;
-  bottom: 110px;
+  bottom: 30px;
   border-radius: 5px;
+}
+.hide {
+  width: 100%;
+  height: 40svh;
+  /* display: none; */
+  background-color: #fff;
+  position: absolute;
+  bottom: 25vh;
 }

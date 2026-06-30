@@ -1,6 +1,11 @@
 import "./Home.css";
-
+import { useState } from "react";
 const Home = () => {
+  const [showdiv, setShowDiv] = useState(false);
+
+  function openDiv() {
+    setShowDiv(true);
+  }
   return (
     <>
       <div className="container">
@@ -13,18 +18,34 @@ const Home = () => {
             referrerPolicy="strict-origin-when-cross-origin"
           />
         </div>
-        <div className="trip">
-          <h1>Find a trip</h1>
-          <div className="input-div">
-            <input
-              type="text"
-              placeholder="Add a Pick-up location"
-              style={{ marginBottom: "15px" }}
-            />
-            <input type="text" placeholder="Enter Your Destination" />
-            <div className="line"></div>
+        {showdiv ? (
+          <div className="trip " style={{ bottom: "65vh" }}>
+            <h1>Find a trip</h1>
+            <div className="input-div">
+              <input
+                type="text"
+                placeholder="Add a Pick-up location"
+                style={{ marginBottom: "15px" }}
+                onClick={openDiv}
+              />
+              <input type="text" placeholder="Enter Your Destination" />
+            </div>
           </div>
-        </div>
+        ) : (
+          <div className="trip ">
+            <h1>Find a trip</h1>
+            <div className="input-div">
+              <input
+                type="text"
+                placeholder="Add a Pick-up location"
+                style={{ marginBottom: "15px" }}
+                onClick={openDiv}
+              />
+              <input type="text" placeholder="Enter Your Destination" />
+            </div>
+          </div>
+        )}
+        {showdiv && <div className="hide"></div>}
       </div>
     </>
   );
